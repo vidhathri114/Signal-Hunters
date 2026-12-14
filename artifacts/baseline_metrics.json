@@ -1,0 +1,35 @@
+{
+  "model": "starter_baseline_lgbm",
+  "seed": 42,
+  "oof_macro_f1": 0.6369117746604691,
+  "fold_macro_f1": [
+    0.6361314476389839,
+    0.6293449421944265,
+    0.6476935099029201,
+    0.6373027077763367,
+    0.6327608736266604
+  ],
+  "oof_eti_metrics": {
+    "eti_recall": 0.3582089552238806,
+    "eti_fpr": 0.11325831702544031,
+    "eti_precision": 0.07952286282306163,
+    "eti_f1": 0.1301518438177874,
+    "eti_pred_rate": 0.11977141042939916,
+    "tp": 120,
+    "fp": 1389,
+    "fn": 215
+  },
+  "phase2_eti_rate": 0.028672680412371133,
+  "phase2_pred_counts": {
+    "eti_candidate": 178,
+    "rfi_persistent": 9,
+    "rfi_intermittent": 11,
+    "satellite_pass": 44,
+    "pulsar": 5910,
+    "frb": 8,
+    "radar_chirp": 46,
+    "scintillating_star": 1,
+    "noise": 1
+  },
+  "elapsed_s": 95.15
+}

@@ -1,0 +1,224 @@
+[
+  {
+    "name": "v1_features_starter_lgbm_balanced",
+    "p1_oof_macro_f1": 0.8998062002036554,
+    "p1_eti": {
+      "eti_recall": 0.8865671641791045,
+      "eti_fpr": 0.007338551859099804,
+      "eti_precision": 0.7674418604651163,
+      "eti_f1": 0.8227146814404432,
+      "eti_pred_rate": 0.030716723549488054,
+      "tp": 297,
+      "fp": 90,
+      "fn": 38
+    },
+    "disguised_macro_f1": 0.30657792343414364,
+    "disguised_eti": {
+      "eti_recall": 0.582089552238806,
+      "eti_fpr": 0.019487932159165035,
+      "eti_precision": 0.44930875576036866,
+      "eti_f1": 0.5071521456436932,
+      "eti_pred_rate": 0.034447178347487895,
+      "tp": 195,
+      "fp": 239,
+      "fn": 140
+    },
+    "p2_eti_rate": 0.11001932989690721,
+    "unlab_eti_rate": 0.0316,
+    "p2_counts": {
+      "eti_candidate": 683,
+      "rfi_persistent": 845,
+      "rfi_intermittent": 1173,
+      "satellite_pass": 433,
+      "pulsar": 495,
+      "frb": 351,
+      "radar_chirp": 313,
+      "scintillating_star": 364,
+      "noise": 1551
+    },
+    "mean_multipliers": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "top_features": [
+      [
+        "dd_on_second_peak_max",
+        2244.8
+      ],
+      [
+        "rel_panel_jump",
+        1968.2
+      ],
+      [
+        "dd_on_curved_minus_dm0",
+        1761.2
+      ],
+      [
+        "dd_on_min",
+        1657.0
+      ],
+      [
+        "rel_mad_cv",
+        1622.1999999999998
+      ],
+      [
+        "dd_on_second_peak_med",
+        1499.3999999999999
+      ],
+      [
+        "patch_nr_chan_3x24_on_min_max",
+        1475.4
+      ],
+      [
+        "zs_b_on_min",
+        1428.6
+      ],
+      [
+        "chirp_p95_mean",
+        1386.0
+      ],
+      [
+        "zc_max_all",
+        1345.4
+      ],
+      [
+        "dd_on_med",
+        1310.2
+      ],
+      [
+        "wide_steep_top1_minus_p3",
+        1293.2
+      ],
+      [
+        "dd_on_std_mean",
+        1269.6
+      ],
+      [
+        "zc_frac_gt3_on",
+        1269.0
+      ],
+      [
+        "zc_indep_on_mean",
+        1258.0
+      ]
+    ]
+  },
+  {
+    "name": "v1_features_reg_lgbm_unweighted_cal",
+    "p1_oof_macro_f1": 0.9010814888907404,
+    "p1_eti": {
+      "eti_recall": 0.8477611940298507,
+      "eti_fpr": 0.0033431180691454662,
+      "eti_precision": 0.8738461538461538,
+      "eti_f1": 0.8606060606060606,
+      "eti_pred_rate": 0.025795698071275498,
+      "tp": 284,
+      "fp": 41,
+      "fn": 51
+    },
+    "disguised_macro_f1": 0.30074188090707094,
+    "disguised_eti": {
+      "eti_recall": 0.5283582089552239,
+      "eti_fpr": 0.010763209393346379,
+      "eti_precision": 0.5728155339805825,
+      "eti_f1": 0.5496894409937888,
+      "eti_pred_rate": 0.024525756012381935,
+      "tp": 177,
+      "fp": 132,
+      "fn": 158
+    },
+    "p2_eti_rate": 0.09681056701030928,
+    "unlab_eti_rate": 0.0252,
+    "p2_counts": {
+      "eti_candidate": 601,
+      "rfi_persistent": 812,
+      "rfi_intermittent": 1189,
+      "satellite_pass": 440,
+      "pulsar": 513,
+      "frb": 368,
+      "radar_chirp": 320,
+      "scintillating_star": 499,
+      "noise": 1466
+    },
+    "mean_multipliers": [
+      0.30000001192092896,
+      1.207142949104309,
+      0.9799998998641968,
+      1.8900001049041748,
+      1.7957141399383545,
+      1.9614284038543701,
+      2.044285774230957,
+      2.3550000190734863,
+      0.7899999618530273
+    ],
+    "top_features": [
+      [
+        "dd_on_second_peak_max",
+        2339.6
+      ],
+      [
+        "rel_panel_jump",
+        2261.4
+      ],
+      [
+        "dd_on_curved_minus_dm0",
+        2025.0
+      ],
+      [
+        "rel_mad_cv",
+        1950.3999999999999
+      ],
+      [
+        "dd_on_second_peak_med",
+        1905.6000000000001
+      ],
+      [
+        "dd_on_min",
+        1754.6
+      ],
+      [
+        "patch_nr_chan_3x24_on_min_max",
+        1733.6
+      ],
+      [
+        "chirp_p95_mean",
+        1671.6
+      ],
+      [
+        "wide_steep_top1_minus_p3",
+        1649.0000000000002
+      ],
+      [
+        "zc_max_all",
+        1647.2000000000003
+      ],
+      [
+        "chirp_p99_mean",
+        1643.2
+      ],
+      [
+        "zc_all6_z0_min",
+        1570.6000000000001
+      ],
+      [
+        "zs_b_on_min",
+        1567.1999999999998
+      ],
+      [
+        "dd_on_med",
+        1546.4
+      ],
+      [
+        "zs_b_score",
+        1526.6
+      ]
+    ]
+  }
+]

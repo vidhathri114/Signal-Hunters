@@ -1,0 +1,39 @@
+# Competition data (must not be committed or redistributed)
+data/
+
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Generated feature caches and large binary/model artifacts
+artifacts/cache/
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.lgb
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+
+# Problem PDF (excluded per project policy)
+Perihelion_Signal_Hunters_PS.pdf
+
+# Submissions
+submissions/
+submission*.csv
+
+# Logs, temporary files, IDE and OS metadata
+*.log
+*.tmp
+*.bak
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
