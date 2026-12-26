@@ -114,6 +114,8 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+> Note: `requirements.txt` covers the core pipeline runtime dependencies (`numpy`, `pandas`, `scipy`, `scikit-learn`, `lightgbm`, `matplotlib`, plus `joblib` transitively via `scikit-learn`). To interactively re-execute `notebooks/eda.ipynb`, also install Jupyter/notebook tooling separately (e.g., `pip install jupyter ipykernel`).
+
 Place the competition dataset under `data/`:
 - `data/phase1/{train_cadences.npy, train_meta.csv, test_cadences.npy, test_meta.csv, sample_submission.csv}`
 - `data/phase2/{test_cadences.npy, test_meta.csv, pks_unlabeled_cadences.npy, pks_unlabeled_meta.csv, sample_submission.csv}`
@@ -123,6 +125,7 @@ Extracts and caches `p1_train_v2`, `p1_test_v2`, `p2_test_v2`, `p2_unlab_v2`, an
 ```bash
 python -m src.build_features_v2
 ```
+> Note: `src/build_features_v2.py` (via `src.pks_sim.disguise_gbt_as_pks_v2`) requires `artifacts/eda_profile.json`. This file is committed in the repository for git clones; if rebuilding from raw `data/` without the committed profile, run `python -m src.eda` first.
 
 ### 5.3 Train Ensemble, Save Bundle, and Generate Submissions
 Trains the 15-model v2 ensemble, verifies `P2_ETI_RATE_GUARD < 0.10` and `validate_submission`, saves `artifacts/v2_lgbm_ensemble.joblib` (with reload parity verification), updates `artifacts/v2_lgbm_experiments.json`, and writes both submission CSVs:
@@ -162,6 +165,8 @@ Signal_Hunters_Starter/
 │   ├── v2_lgbm_ensemble.joblib       # (gitignored) Saved 15-model LightGBM bundle & multipliers
 │   └── cache/                        # (gitignored) Cached v1/v2 feature matrices & parent map
 ├── data/                             # (gitignored) Competition Phase 1 & Phase 2 datasets
+├── notebooks/
+│   └── eda.ipynb                     # Executed EDA notebook (9 labels, 4 origins, GBT vs PKS plots)
 ├── src/
 │   ├── config.py                     # Paths, seed, class labels, priority order, telescope params
 │   ├── data.py                       # Data loaders, parent-real mapper, parent-grouped CV, submission validator
